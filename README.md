@@ -1,24 +1,24 @@
-# DarshanMitr — Smart Pilgrimage Management
+# 🛕 DarshanMitr — Smart Pilgrimage Management
 
 A web-based pilgrimage-management project exploring how digital tools can improve devotee guidance, crowd awareness, queue experiences, and emergency assistance at major pilgrimage destinations.
 
-## Project overview
+## 💡 Project overview
 
 DarshanMitr brings several visitor-facing concepts into one interface:
 
-- **Crowd awareness:** dashboard concept for viewing congestion zones.
-- **Virtual queues:** slot booking and queue-pass experience.
-- **Pilgrim guidance:** itinerary and accessibility-oriented planning.
-- **Safety support:** emergency SOS and assistance information.
-- **Visitor information:** temple details, cultural content, and multilingual assistance concepts.
+- **Crowd awareness:** Dashboard concept for viewing congestion zones.
+- **Virtual queues:** Slot booking and queue-pass experience.
+- **Pilgrim guidance:** Itinerary and accessibility-oriented planning.
+- **Safety support:** Emergency SOS and assistance information.
+- **Visitor information:** Temple details, cultural content, and multilingual assistance concepts.
 
-## Technology
+## 🧰 Technology
 
 - Next.js and React
 - JavaScript / TypeScript
 - Tailwind CSS and reusable UI components
 
-## Visual preview
+## 🖼️ Visual preview
 
 The repository includes a map visual asset:
 
@@ -28,18 +28,17 @@ The repository includes a map visual asset:
 - [Browse the application source](https://github.com/adharika4/DarshanMitr/tree/main)
 - [Open the included MP4 media file](https://github.com/adharika4/DarshanMitr/blob/main/public/api_thumb_600.mp4)
 
-## Implementation status
+## ⚙️ Implementation status
 
 The repository contains the frontend application and visual prototypes. Some advanced capabilities—such as live crowd feeds, real queue integrations, emergency-service integrations, and AI/IoT functionality—are concepts or placeholders rather than connected production services.
 
 Please treat the interface as a project prototype, not a deployed live pilgrimage-management service.
 
-## Run locally
+## ▶️ Run locally
 
-Clone the repository: https://github.com/adharika4/DarshanMitr.git
+Clone the repository:
 
-Then run:
-
+    git clone https://github.com/adharika4/DarshanMitr.git
     cd DarshanMitr
     npm install
     npm run dev
