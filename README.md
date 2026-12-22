@@ -1,38 +1,51 @@
-# DarshanMitr
-🌐 Smart Pilgrimage Hub – Crowd Management for Temples
-🚩 Problem
+# DarshanMitr — Smart Pilgrimage Management
 
-Major pilgrimage centers like Somnath, Dwarka, Ambaji, and Pavagadh in Gujarat attract lakhs of devotees, leading to challenges such as overcrowding, long queues, safety risks, mobility issues, and lack of real-time communication. Traditional manual management methods fall short during peak seasons and festivals.
+A web-based pilgrimage-management project exploring how digital tools can improve devotee guidance, crowd awareness, queue experiences, and emergency assistance at major pilgrimage destinations.
 
-💡 Our Solution
+## Project overview
 
-Smart Pilgrimage Hub is a futuristic, web-based platform designed to ensure safe, inclusive, and seamless pilgrimage experiences.
-It combines AI/ML, IoT, AR/VR, and smart UI/UX concepts (frontend showcased with placeholders) to demonstrate how technology can transform temple crowd management.
+DarshanMitr brings several visitor-facing concepts into one interface:
 
-🌟 Key Features (Frontend Prototypes Visible)
+- **Crowd awareness:** dashboard concept for viewing congestion zones.
+- **Virtual queues:** slot booking and queue-pass experience.
+- **Pilgrim guidance:** itinerary and accessibility-oriented planning.
+- **Safety support:** emergency SOS and assistance information.
+- **Visitor information:** temple details, cultural content, and multilingual assistance concepts.
 
-🗺️ AI-Powered Crowd Dashboard – Real-time digital twin map with congestion heat zones (Green/Orange/Red).
+## Technology
 
-📅 Smart Queue & Darshan System – Virtual slot booking, digital queue passes, countdown timers, VR darshan preview.
+- Next.js and React
+- JavaScript / TypeScript
+- Tailwind CSS and reusable UI components
 
-🧭 Personalized Pilgrim Planner – Age/health-based itineraries with accessible routes for elderly & differently-abled.
+## Visual preview
 
-🎮 Gamification (Seva Points) – Reward system for eco-friendly transport, discipline, and crowd cooperation.
+The repository includes a map visual asset:
 
-🚑 Emergency & Safety Hub – Floating SOS button, medic/security locator, panic detection placeholders.
+![DarshanMitr map preview](public/mapshot.jpg)
 
-🚗 Traffic & Parking Module – Parking availability, shuttle timings, Google Maps integration.
+- [Open the map image](https://raw.githubusercontent.com/adharika4/DarshanMitr/main/public/mapshot.jpg)
+- [Browse the application source](https://github.com/adharika4/DarshanMitr/tree/main)
+- [Open the included MP4 media file](https://github.com/adharika4/DarshanMitr/blob/main/public/api_thumb_600.mp4)
 
-📖 Pilgrim Engagement – Cultural stories, festival insights, and AR/VR immersive experiences.
+## Implementation status
 
-🤖 Multilingual AI Chatbot – Spiritual + functional Q&A (queue times, prayers, temple info).
+The repository contains the frontend application and visual prototypes. Some advanced capabilities—such as live crowd feeds, real queue integrations, emergency-service integrations, and AI/IoT functionality—are concepts or placeholders rather than connected production services.
 
-🚀 Impact
+Please treat the interface as a project prototype, not a deployed live pilgrimage-management service.
 
-✅ Reduced waiting times & safer crowd flow.
+## Run locally
 
-✅ Faster emergency response & health assistance.
+Clone the repository: https://github.com/adharika4/DarshanMitr.git
 
-✅ Inclusive experience for elderly, women, children, and differently-abled devotees.
+Then run:
 
-✅ Boost to cultural tourism & digital transformation of heritage sites.
+    cd DarshanMitr
+    npm install
+    npm run dev
+
+Open the local development URL printed by Next.js.
+
+---
+
+Built as a product concept focused on safer, more accessible pilgrimage experiences.
